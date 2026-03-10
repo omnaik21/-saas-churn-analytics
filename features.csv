@@ -1,0 +1,23 @@
+feature_id,feature_name,feature_category,min_plan,release_date
+1,Dashboard Analytics,core,free,2022-01-01
+2,Basic Reporting,core,free,2022-01-01
+3,Data Export (CSV),core,free,2022-02-15
+4,Email Notifications,core,free,2022-03-01
+5,User Management,core,free,2022-03-01
+6,Team Collaboration,collaboration,starter,2022-06-01
+7,Shared Workspaces,collaboration,starter,2022-07-15
+8,Comments & Annotations,collaboration,starter,2022-08-01
+9,Role Based Access,collaboration,starter,2022-09-01
+10,Custom Reports,advanced,pro,2022-10-01
+11,Advanced Analytics,advanced,pro,2022-11-01
+12,Automated Workflows,advanced,pro,2023-01-15
+13,Predictive Insights,advanced,pro,2023-03-01
+14,Bulk Data Operations,advanced,pro,2023-04-01
+15,API Access,integration,pro,2022-06-15
+16,Slack Integration,integration,pro,2022-09-15
+17,Zapier Integration,integration,pro,2023-02-01
+18,Salesforce Sync,integration,pro,2023-05-01
+19,White Label Branding,enterprise,enterprise,2023-01-01
+20,Dedicated Support,enterprise,enterprise,2023-01-01
+21,Custom Integrations,enterprise,enterprise,2023-06-01
+22,SLA Guarantee,enterprise,enterprise,2023-06-01

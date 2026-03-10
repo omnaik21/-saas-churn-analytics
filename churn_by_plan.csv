@@ -1,0 +1,5 @@
+plan_type,total_subs,churned,active,churn_rate_pct,avg_mrr
+trial,1799,728,1071,40.5,0
+starter,3538,1262,2276,35.7,499
+pro,2228,455,1773,20.4,1999
+enterprise,664,62,602,9.3,7999

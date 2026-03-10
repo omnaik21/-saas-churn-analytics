@@ -1,0 +1,23 @@
+feature_name,feature_category,min_plan,users_who_used_it,total_usage_events,avg_session_mins
+"User Management",core,free,4905,14251,25.5
+"Data Export (CSV)",core,free,4895,14049,25.6
+"Basic Reporting",core,free,4890,14231,25.5
+"Email Notifications",core,free,4889,14263,25.4
+"Dashboard Analytics",core,free,4885,14073,25.3
+"Shared Workspaces",collaboration,starter,4878,14157,25.5
+"Role Based Access",collaboration,starter,4872,14142,25.6
+"Comments & Annotations",collaboration,starter,4855,14058,25.8
+"Team Collaboration",collaboration,starter,4850,14089,25.5
+"Predictive Insights",advanced,pro,2251,6936,37.0
+"Advanced Analytics",advanced,pro,2234,6731,37.0
+"API Access",integration,pro,2234,6875,36.6
+"Slack Integration",integration,pro,2226,6871,37.1
+"Custom Reports",advanced,pro,2222,6898,37.2
+"Salesforce Sync",integration,pro,2222,6832,36.9
+"Bulk Data Operations",advanced,pro,2206,6766,36.6
+"Zapier Integration",integration,pro,2198,6657,37.0
+"Automated Workflows",advanced,pro,2183,6702,36.5
+"Custom Integrations",enterprise,enterprise,548,1940,50.0
+"Dedicated Support",enterprise,enterprise,538,1911,50.0
+"SLA Guarantee",enterprise,enterprise,533,1901,48.9
+"White Label Branding",enterprise,enterprise,529,1923,49.8
